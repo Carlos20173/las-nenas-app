@@ -22,6 +22,9 @@ jobs:
 
       - name: Configurar Android
         uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
+          accept-android-sdk-licenses: true
         
       - name: Aceptar licencias Android
         run: yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses
